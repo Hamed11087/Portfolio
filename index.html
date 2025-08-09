@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ملف حمد البقيس — موقع شخصي</title>
+  <meta name="description" content="موقع شخصي بسيط وجذاب لعرض الأعمال والتواصل.">
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* خطوط عربية افتراضية */
+    :root { --bg-grad: linear-gradient(to bottom, #ffffff, #f8fafc); }
+    body { font-feature-settings: "rlig" 1, "calt" 1; }
+    .chip { @apply inline-flex items-center gap-1 text-xs px-3 py-1 rounded-full bg-slate-100 text-slate-700; }
+  </style>
+</head>
+<body class="min-h-screen bg-[image:var(--bg-grad)] text-slate-900 selection:bg-slate-900 selection:text-white">
+  <!-- شريط علوي -->
+  <header class="sticky top-0 z-30 backdrop-blur bg-white/70 border-b">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <div class="h-9 w-9 rounded-2xl bg-slate-900 text-white grid place-items-center text-sm">ح</div>
+        <span class="font-semibold">حمد البقيس</span>
+      </div>
+      <nav class="hidden md:flex items-center gap-5 text-sm">
+        <a href="#about" class="hover:underline">نبذة</a>
+        <a href="#projects" class="hover:underline">الأعمال</a>
+        <a href="#services" class="hover:underline">الخدمات</a>
+        <a href="#contact" class="hover:underline">تواصل</a>
+      </nav>
+      <a id="waTop" href="https://wa.me/966500000000" target="_blank" class="px-3 py-1.5 rounded-xl bg-slate-900 text-white text-sm">واتساب</a>
+    </div>
+  </header>
+
+  <!-- البطل -->
+  <section class="max-w-6xl mx-auto px-4 pt-10 pb-6">
+    <div class="grid md:grid-cols-2 gap-6 items-center">
+      <div class="space-y-4">
+        <h1 class="text-3xl md:text-5xl font-extrabold leading-tight">
+          أهلاً، أنا حمد البقيس
+        </h1>
+        <p class="text-slate-700 text-lg md:text-xl">
+          طالب CIT | مطوّر مبتدئ — أبني حلولًا بسيطة تؤدي الغرض بكفاءة.
+        </p>
+        <div class="flex flex-wrap items-center gap-2 text-sm text-slate-600">
+          <span class="chip">📍 الدمام، السعودية</span>
+          <span class="chip">جاهز للعمل الحر</span>
+        </div>
+        <div class="flex flex-wrap gap-3 pt-2">
+          <a href="#projects" class="px-4 py-2 rounded-2xl bg-slate-900 text-white text-sm">مشاهدة الأعمال</a>
+          <a href="#contact" class="px-4 py-2 rounded-2xl border text-sm">تواصل الآن</a>
+          <a id="gh" href="https://github.com/username" target="_blank" class="px-3 py-2 rounded-2xl text-sm underline">GitHub</a>
+          <a id="li" href="https://www.linkedin.com/in/username/" target="_blank" class="px-3 py-2 rounded-2xl text-sm underline">LinkedIn</a>
+        </div>
+      </div>
+      <div class="rounded-3xl shadow-sm overflow-hidden">
+        <!-- صورة/عنصر نائب -->
+        <div class="relative h-56 md:h-72 w-full bg-gradient-to-br from-slate-100 to-slate-200">
+          <svg viewBox="0 0 200 120" class="absolute inset-0 h-full w-full opacity-70">
+            <defs>
+              <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+                <stop offset="0%" stop-opacity="1" />
+                <stop offset="100%" stop-opacity="0.3" />
+              </linearGradient>
+            </defs>
+            <rect x="0" y="0" width="200" height="120" fill="url(#g)"></rect>
+            <g fill="currentColor" class="text-slate-300">
+              <circle cx="40" cy="40" r="6"></circle>
+              <circle cx="80" cy="80" r="10"></circle>
+              <circle cx="140" cy="35" r="8"></circle>
+              <circle cx="170" cy="90" r="5"></circle>
+            </g>
+          </svg>
+          <div class="absolute bottom-2 right-2 text-xs text-slate-600 bg-white/70 backdrop-blur px-2 py-1 rounded-full">صورة شخصية</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- نبذة -->
+  <section id="about" class="max-w-6xl mx-auto px-4 py-8">
+    <div class="rounded-3xl border bg-white/70">
+      <div class="px-6 pt-5 text-xl font-bold">نبذة مختصرة</div>
+      <div class="px-6 pb-6 pt-2 text-slate-700 leading-8">
+        مطوّر مهتم ببناء مواقع بسيطة وسريعة وتجارب استخدام عربية أنيقة. لدي خبرة أساسية في Power BI و PowerShell و HTML/CSS/JS.
+        أبحث عن فرص للتعاون في مشاريع حقيقية تضيف قيمة واضحة.
+      </div>
+    </div>
+  </section>
+
+  <!-- المشاريع -->
+  <section id="projects" class="max-w-6xl mx-auto px-4 py-8">
+    <div class="flex items-center justify-between mb-4">
+      <h2 class="text-2xl font-bold">الأعمال</h2>
+      <a href="https://github.com/username" target="_blank" class="text-sm underline">عرض المزيد على GitHub</a>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <!-- بطاقة مشروع -->
+      <div class="rounded-2xl border bg-white/80 hover:shadow transition">
+        <div class="relative h-40 w-full overflow-hidden rounded-t-2xl bg-gradient-to-br from-slate-100 to-slate-200">
+          <div class="absolute bottom-2 right-2 text-xs text-slate-600 bg-white/70 px-2 py-1 rounded-full">لوحة تحليل بيانات — Power BI</div>
+        </div>
+        <div class="p-4 space-y-2">
+          <div class="font-semibold text-base">لوحة تحليل بيانات — Power BI</div>
+          <p class="text-sm text-slate-600">تصميم Dashboard لعرض مؤشرات الأداء KPI مع Drill-through وتصفية تفاعلية.</p>
+          <div class="flex flex-wrap gap-2">
+            <span class="chip">Power BI</span>
+            <span class="chip">Data Viz</span>
+            <span class="chip">DAX</span>
+          </div>
+          <a href="#" class="inline-flex items-center gap-1 text-sm underline mt-1">معاينة</a>
+        </div>
+      </div>
+
+      <div class="rounded-2xl border bg-white/80 hover:shadow transition">
+        <div class="relative h-40 w-full overflow-hidden rounded-t-2xl bg-gradient-to-br from-slate-100 to-slate-200">
+          <div class="absolute bottom-2 right-2 text-xs text-slate-600 bg-white/70 px-2 py-1 rounded-full">بوت أتمتة — PowerShell</div>
+        </div>
+        <div class="p-4 space-y-2">
+          <div class="font-semibold text-base">بوت أتمتة — PowerShell</div>
+          <p class="text-sm text-slate-600">تنبيه تلقائي بانتهاء تراخيص البرامج عبر البريد مع CSV مصدر.</p>
+          <div class="flex flex-wrap gap-2">
+            <span class="chip">PowerShell</span>
+            <span class="chip">Automation</span>
+          </div>
+          <a href="#" class="inline-flex items-center gap-1 text-sm underline mt-1">معاينة</a>
+        </div>
+      </div>
+
+      <div class="rounded-2xl border bg-white/80 hover:shadow transition">
+        <div class="relative h-40 w-full overflow-hidden rounded-t-2xl bg-gradient-to-br from-slate-100 to-slate-200">
+          <div class="absolute bottom-2 right-2 text-xs text-slate-600 bg-white/70 px-2 py-1 rounded-full">موقع بسيط — HTML/CSS/JS</div>
+        </div>
+        <div class="p-4 space-y-2">
+          <div class="font-semibold text-base">موقع بسيط — HTML/CSS/JS</div>
+          <p class="text-sm text-slate-600">صفحة تعريفية شخصية سريعة وخفيفة مع استضافة مجانية.</p>
+          <div class="flex flex-wrap gap-2">
+            <span class="chip">HTML</span>
+            <span class="chip">CSS</span>
+            <span class="chip">JavaScript</span>
+          </div>
+          <a href="#" class="inline-flex items-center gap-1 text-sm underline mt-1">معاينة</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- الخدمات -->
+  <section id="services" class="max-w-6xl mx-auto px-4 py-8">
+    <h2 class="text-2xl font-bold mb-4">الخدمات</h2>
+    <div class="grid md:grid-cols-3 gap-5">
+      <div class="rounded-2xl border bg-white/80 p-4">
+        <div class="font-semibold text-base">مواقع شخصية وشركات</div>
+        <div class="text-slate-600 text-sm mt-1">تصميم واجهات عربية بسيطة وجذابة.</div>
+      </div>
+      <div class="rounded-2xl border bg-white/80 p-4">
+        <div class="font-semibold text-base">لوحات Power BI</div>
+        <div class="text-slate-600 text-sm mt-1">تحويل بياناتك إلى قرارات.</div>
+      </div>
+      <div class="rounded-2xl border bg-white/80 p-4">
+        <div class="font-semibold text-base">أتمتة PowerShell</div>
+        <div class="text-slate-600 text-sm mt-1">توفير الوقت بتدفقات عمل ذكية.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- تواصل -->
+  <section id="contact" class="max-w-6xl mx-auto px-4 py-10">
+    <div class="grid md:grid-cols-2 gap-6 items-stretch">
+      <div class="rounded-3xl border bg-white/80 p-6">
+        <div class="text-xl font-bold mb-3">دعنا نبدأ مشروعك</div>
+        <div class="grid gap-3">
+          <input id="name" type="text" placeholder="الاسم" class="rounded-xl border px-3 py-2" />
+          <input id="email" type="email" placeholder="البريد الإلكتروني" class="rounded-xl border px-3 py-2" />
+          <textarea id="msg" placeholder="اكتب رسالتك بإيجاز..." class="rounded-xl border px-3 py-2 min-h-[120px]"></textarea>
+          <div class="flex gap-3">
+            <a id="sendBtn" href="#" class="px-4 py-2 rounded-2xl bg-slate-900 text-white text-sm">أرسل</a>
+            <a id="waBtn" href="https://wa.me/966537695817" target="_blank" class="px-4 py-2 rounded-2xl border text-sm">تواصل واتساب</a>
+          </div>
+          <div class="text-xs text-slate-500">لن يتم حفظ بياناتك — الإرسال يتم عبر بريدك أو واتساب فقط.</div>
+        </div>
+      </div>
+
+      <div class="rounded-3xl border bg-white/80 p-6 space-y-3 text-slate-700">
+        <div class="text-xl font-bold">معلومات التواصل</div>
+        <a id="mailLink" href="mailto:hamad11087@gmail.com" class="block underline">hamad11087@gmail.com</a>
+        <a id="telLink" href="tel:+966500000000" class="block underline">966537695817+</a>
+        <a id="gh2" href="https://github.com/username" target="_blank" class="block underline">GitHub</a>
+        <a id="li2" href="https://www.linkedin.com/in/username/" target="_blank" class="block underline">LinkedIn</a>
+        <div class="text-xs text-slate-500">موقع ثابت بدون بناء — يعمل مباشرة على أي استضافة.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- تذييل -->
+  <footer class="border-t bg-white/60">
+    <div class="max-w-6xl mx-auto px-4 py-6 text-sm text-slate-600 flex flex-wrap items-center justify-between gap-2">
+      <div>© <span id="year"></span> حمد البقيس. جميع الحقوق محفوظة.</div>
+      <div class="flex items-center gap-2">
+        <a href="#" class="underline">سياسة الخصوصية</a>
+        <span>•</span>
+        <a href="#" class="underline">الشروط</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // تهيئة بسيطة
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // mailto ديناميكي
+    const sendBtn = document.getElementById('sendBtn');
+    sendBtn.addEventListener('click', function(e) {
+      const name = document.getElementById('name').value || 'عميل';
+      const email = document.getElementById('email').value || '';
+      const msg = document.getElementById('msg').value || '';
+
+      const subject = encodeURIComponent(`[موقع — تواصل] من ${name}`);
+      const body = encodeURIComponent(`الاسم: ${name}\nالبريد: ${email}\n\nالرسالة:\n${msg}`);
+      const target = 'hamad@example.com'; // عدّل بريدك هنا
+
+      const link = `mailto:${target}?subject=${subject}&body=${body}`;
+      sendBtn.setAttribute('href', link);
+    });
+  </script>
+</body>
+</html>
